@@ -17,6 +17,7 @@ const commonFeatureRouter = require("./routes/common/feature-routes");
 
 const dotenv = require("dotenv");
 dotenv.config({ path: '../.env' }); 
+console.log(  process.env.MONGO_URI)
 mongoose
   .connect(process.env.MONGO_URI)
   .then(() => console.log("MongoDB connected"))
